@@ -1,0 +1,12 @@
+{
+  "name": "createwithaaryan-portfolio-builder",
+  "version": "1.0.0",
+  "description": "Student portfolio builder served with Node.js",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "engines": { "node": ">=18" },
+  "license": "MIT"
+}

@@ -1,0 +1,415 @@
+<!doctype html>
+<html lang="en" data-theme="apple">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>createwithaaryan – Student Portfolio Builder</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;500;600;700;800&family=Newsreader:ital,wght@0,400;0,600;1,400&family=JetBrains+Mono:wght@400;600;700&family=Fredoka:wght@500;600;700&family=Yellowtail&family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@400;500;600&family=Mrs+Saint+Delafield&family=Montserrat:wght@500;700;900&display=swap" rel="stylesheet">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js" defer></script>
+<link rel="stylesheet" href="styles.css">
+<style id="pcss"></style>
+</head>
+<body data-view="edit">
+
+<!-- ========================================================================
+     VIEW 1: LANDING PAGE
+     ======================================================================== -->
+<div class="view hero-land" id="land">
+  <div class="sphere" aria-hidden="true"></div>
+
+
+  <main class="land-main">
+    <svg class="land-mark" viewBox="0 0 24 24" width="30" height="30" aria-hidden="true">
+      <g fill="#111"><path id="blade" d="M12 2 L13.9 13 L12 11.2 L10.1 13 Z"/><use href="#blade" transform="rotate(120 12 12)"/><use href="#blade" transform="rotate(240 12 12)"/></g>
+    </svg>
+
+    <div class="land-grid">
+      <div class="land-head">
+        <h2><span class="light">Design your</span><br><strong>portfolio</strong></h2>
+        <div class="btns">
+          <button class="b cta-red" id="goUp2" type="button">Create your portfolio</button>
+          <button class="b cta-ghost" id="goDemoHero" type="button">Launch Live Demo (No Sign-Up)</button>
+        </div>
+      </div>
+      <p class="land-copy">Build a standout student portfolio in minutes. Add your projects, internships, coursework, and resume—then export a single self-contained HTML webpage or a print-ready PDF for recruiters.</p>
+    </div>
+  </main>
+
+
+  <header class="land-bar">
+    <div class="brand">
+      <h1 class="logo"><span class="logo-dot"></span>createwithaaryan</h1>
+      <div class="follow" aria-label="Follow createwithaaryan">
+        <span class="follow-label"></span>
+        <div class="follow-icons">
+          <!-- Replace each href with your own profile link -->
+          <a class="soc" href="https://www.instagram.com/aaryanxpansion_" target="_blank" rel="noopener noreferrer" aria-label="Instagram" title="Instagram">
+            <svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><defs><linearGradient id="igGrad" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#feda75"/><stop offset="0.35" stop-color="#fa7e1e"/><stop offset="0.65" stop-color="#d62976"/><stop offset="1" stop-color="#4f5bd5"/></linearGradient></defs><rect x="1" y="1" width="22" height="22" rx="6" fill="url(#igGrad)"/><rect x="5.6" y="5.6" width="12.8" height="12.8" rx="4" fill="none" stroke="#fff" stroke-width="1.7"/><circle cx="12" cy="12" r="3.1" fill="none" stroke="#fff" stroke-width="1.7"/><circle cx="16.1" cy="7.9" r="1" fill="#fff"/></svg>
+          </a>
+          <a class="soc" href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" title="LinkedIn">
+            <svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><rect x="1" y="1" width="22" height="22" rx="4" fill="#0a66c2"/><circle cx="7.1" cy="7.2" r="1.7" fill="#fff"/><rect x="5.6" y="10" width="3" height="8.6" fill="#fff"/><path fill="#fff" d="M11 10h2.9v1.2c.5-.8 1.5-1.4 2.9-1.4 2.7 0 3.3 1.8 3.3 4.1v4.7h-3v-4.2c0-1 0-2.2-1.4-2.2s-1.7 1-1.7 2.1v4.3H11V10z"/></svg>
+          </a>
+          <a class="soc" href="https://github.com/" target="_blank" rel="noopener noreferrer" aria-label="GitHub" title="GitHub">
+            <svg viewBox="0 0 16 16" width="24" height="24" aria-hidden="true"><path fill="#181717" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+    <div class="nav-actions">
+      <button class="b alt land-btn-ghost" id="goIn" type="button">Log in</button>
+      <button class="b land-btn-solid" id="goUp" type="button">Sign up</button>
+    </div>
+  </header>
+</div>
+
+<!-- ========================================================================
+     VIEW 2: SIGN UP / LOG IN
+     ======================================================================== -->
+<div class="view authwrap" id="auth" hidden>
+  <div class="authbox">
+    <button class="link-btn" id="home" type="button">← Back to home</button>
+    <div class="seg">
+      <button id="mUp" type="button" aria-pressed="true">Sign up</button>
+      <button id="mIn" type="button" aria-pressed="false">Log in</button>
+    </div>
+    <form id="aForm" novalidate>
+      <div id="fName">
+        <label for="aName">Full name</label>
+        <input id="aName" autocomplete="name" placeholder="Your full name">
+      </div>
+      <label for="aEmail">Email address</label>
+      <input id="aEmail" type="email" autocomplete="email" placeholder="you@gmail.com">
+      <label for="aPass">Password <span class="hint">Min. 6 characters</span></label>
+      <input id="aPass" type="password" autocomplete="new-password" placeholder="••••••">
+      <div class="err" id="aErr" role="alert"></div>
+      <div class="btns">
+        <button class="b" id="aGo" type="submit" style="width:100%">Create account</button>
+      </div>
+    </form>
+    <div style="margin-top:14px;text-align:center">
+      <button class="link-btn" id="authDemoBtn" type="button" style="margin:0;color:var(--acc)">Or continue in Instant Demo mode →</button>
+    </div>
+    <p style="font-size:12px;color:var(--mute);margin:12px 0 0;text-align:center">Accounts &amp; portfolios are stored locally in your browser on this device.</p>
+  </div>
+</div>
+
+<!-- ========================================================================
+     VIEW 3: PORTFOLIO BUILDER DASHBOARD
+     ======================================================================== -->
+<div id="dash" hidden>
+  <header class="top">
+    <div class="top-left">
+      <div>
+        <h1 class="logo"><span class="logo-dot"></span>createwithaaryan</h1>
+        <p id="hi">Guest Demo Mode</p>
+      </div>
+    </div>
+    <div class="top-right">
+      <button class="b alt sm" id="openAccount" type="button" hidden>My Account</button>
+      <button class="b sm" id="openAdmin" type="button" hidden>🛡 Admin Console</button>
+      <select id="presetPicker" class="preset-select" aria-label="Load sample student persona">
+        <option value=""> Load Sample Persona…</option>
+        <option value="cs">💻 CS &amp; Engineering (Aaryan Giri)</option>
+        <option value="ux"> Design / UI-UX Persona (snehal puri)</option>
+        <option value="ds"> Data Science &amp; AI Persona (aditya muttepawar)</option>
+        <option value="blank">Blank Portfolio</option>
+      </select>
+      <select id="pdfModeTop" class="preset-select" aria-label="PDF Layout Mode" title="Choose how your PDF is formatted">
+        <option value="seamless">PDF: Seamless 1-Page</option>
+        <option value="a4"> PDF: Standard A4 Pages</option>
+      </select>
+      <button class="b sm" id="topDlHtml" type="button">⬇ Download HTML</button>
+      <button class="b sm" id="topDlPdf" type="button" style="background:linear-gradient(135deg,#e11d48,#f43f5e)">📄 Download PDF</button>
+      <button class="b alt sm" id="themeToggle" type="button" title="Toggle Dark/Light Editor Theme"> Light UI</button>
+      <button class="b alt sm" id="logout" type="button">Exit</button>
+    </div>
+  </header>
+
+  <!-- 4 Dashboard Metric Cards -->
+  <div class="stats">
+    <div>
+      <small>Profile Completeness</small>
+      <b id="s1">0%</b>
+      <div class="track"><div id="bar"></div></div>
+    </div>
+    <div>
+      <small>Projects &amp; Work</small>
+      <b id="s2">0</b>
+    </div>
+    <div>
+      <small>Skills &amp; Courses</small>
+      <b id="s3">0</b>
+    </div>
+    <div>
+      <small>Active Template</small>
+      <b id="s4">Clean</b>
+    </div>
+  </div>
+
+  <!-- Mobile Edit/Preview Switcher -->
+  <div class="tabs">
+    <button id="tEdit" type="button" aria-pressed="true"> Edit Details</button>
+    <button id="tPrev" type="button" aria-pressed="false"> Live Preview</button>
+  </div>
+
+  <main class="app">
+    <!-- LEFT PANEL: PORTFOLIO EDITOR -->
+    <section class="panel" aria-label="Portfolio details">
+      <div class="sec-head">
+        <h2>1. Choose a Template (26 Styles)</h2>
+      </div>
+      <div class="tpl-cats" id="tplCats" role="group" aria-label="Filter templates by category">
+        <button type="button" data-cat="all" aria-pressed="true">All (26)</button>
+        <button type="button" data-cat="minimal" aria-pressed="false">Minimal &amp; Clean</button>
+        <button type="button" data-cat="dev" aria-pressed="false">Developer &amp; Tech</button>
+        <button type="button" data-cat="creative" aria-pressed="false">Creative &amp; Bold</button>
+        <button type="button" data-cat="academic" aria-pressed="false">Academic &amp; Pro</button>
+      </div>
+      <div class="tpls" id="tpls"></div>
+
+      <div class="sec-head">
+        <h2>2. Personal &amp; Academic Profile</h2>
+      </div>
+      <div class="row2">
+        <div>
+          <label for="name">Full name</label>
+          <input id="name" autocomplete="name" placeholder="Your full name">
+        </div>
+        <div>
+          <label for="role">Headline / Role</label>
+          <input id="role" placeholder="Your headline or role">
+        </div>
+      </div>
+
+      <div class="row2">
+        <div>
+          <label for="status">Availability badge</label>
+          <input id="status" placeholder="Your availability">
+        </div>
+        <div>
+          <label for="location">Location</label>
+          <input id="location" placeholder="City, Country">
+        </div>
+      </div>
+
+      <label for="bio">About / Bio</label>
+      <textarea id="bio" placeholder="Write 2–3 sentences about what you build, study, and what opportunities you're looking for..."></textarea>
+
+      <div class="row2">
+        <div>
+          <label for="school">University &amp; Grad Year</label>
+          <input id="school" placeholder="Degree, university &amp; year">
+        </div>
+        <div>
+          <label for="gpa">GPA / CGPA / Honors</label>
+          <input id="gpa" placeholder="Your GPA or honors">
+        </div>
+      </div>
+
+      <div class="sec-head">
+        <h2>3. Skills &amp; Coursework</h2>
+      </div>
+      <label for="skills">Technical &amp; Soft Skills <span class="hint">Comma-separated</span></label>
+      <input id="skills" placeholder="Skill 1, Skill 2, Skill 3">
+
+      <label for="coursework">Relevant Coursework &amp; Certifications <span class="hint">Comma-separated</span></label>
+      <input id="coursework" placeholder="Course 1, Course 2, Certification 1">
+
+      <div class="sec-head">
+        <h2>4. Contact &amp; Social Links</h2>
+      </div>
+      <div class="row2">
+        <div>
+          <label for="email">Email</label>
+          <input id="email" type="email" placeholder="you@gmail.com">
+        </div>
+        <div>
+          <label for="link">Website / Portfolio URL</label>
+          <input id="link" placeholder="yourwebsite.com">
+        </div>
+      </div>
+      <div class="row2">
+        <div>
+          <label for="github">GitHub <span class="hint">username or URL</span></label>
+          <input id="github" placeholder="username">
+        </div>
+        <div>
+          <label for="linkedin">LinkedIn <span class="hint">username or URL</span></label>
+          <input id="linkedin" placeholder="username">
+        </div>
+      </div>
+      <label for="insta">Instagram <span class="hint">aaryanxpansion_
+</span></label>
+      <input id="insta" placeholder="@username">
+
+      <div class="sec-head">
+        <h2>5. Profile Photo &amp; Resume</h2>
+      </div>
+      <label for="photo">Profile Photo <span class="hint">Auto-resized for fast export</span></label>
+      <input id="photo" type="file" accept="image/*">
+      <div class="btns" style="margin-top:8px">
+        <button class="b alt sm" id="genAvatar" type="button">Generate Illustrated Avatar</button>
+        <button class="b alt sm" id="rmPhoto" type="button">Remove Photo</button>
+      </div>
+
+      <label for="resume" style="margin-top:14px">Resume / CV <span class="hint">PDF or .docx up to 1 MB</span></label>
+      <input id="resume" type="file" accept=".pdf,.docx">
+      <div class="btns" style="margin-top:8px">
+        <button class="b alt sm" id="genSampleRes" type="button"> Attach Sample Resume PDF</button>
+        <button class="b alt sm" id="rmRes" type="button">Remove Resume</button>
+      </div>
+
+      <div class="sec-head">
+        <h2>6. Projects</h2>
+        <button class="b sm" id="addProj" type="button">+ Add Project</button>
+      </div>
+      <div id="projs"></div>
+
+      <div class="sec-head">
+        <h2>7. Experience &amp; Leadership</h2>
+        <button class="b sm" id="addExp" type="button">+ Add Experience</button>
+      </div>
+      <div id="exps"></div>
+
+      <div class="sec-head">
+        <h2>8. Export Portfolio (HTML &amp; PDF)</h2>
+      </div>
+      <label for="pdfMode">PDF Page Layout Format <span class="hint">Fixes page-cut &amp; margin issues</span></label>
+      <select id="pdfMode">
+        <option value="seamless">Seamless Full-Page PDF (Single continuous page — zero cut-off cards)</option>
+        <option value="a4">Standard A4 Multi-Page PDF (Smart page-breaks with full background fill)</option>
+      </select>
+
+      <div class="export-grid">
+        <button class="b" id="downloadHtml" type="button">⬇ Download Standalone HTML (.html)</button>
+        <button class="b" id="dlPdf" type="button" style="background:linear-gradient(135deg,#e11d48,#f43f5e)">📄 Download Portfolio PDF (.pdf)</button>
+      </div>
+      <div class="btns" style="margin-top:8px">
+        <button class="b alt sm" id="copy" type="button"> Copy HTML Code</button>
+        <button class="b alt sm" id="print" type="button"> Print / Save PDF</button>
+        <button class="b alt sm" id="exportJson" type="button"> Export JSON</button>
+        <button class="b alt sm" id="importJsonBtn" type="button">Import JSON</button>
+        <input id="importJsonInput" type="file" accept=".json,application/json" hidden>
+        <button class="b danger sm" id="reset" type="button">Reset to Aaryan Giri</button>
+      </div>
+      <div class="status-banner" id="msg" role="status"></div>
+    </section>
+
+    <!-- RIGHT PANEL: LIVE INTERACTIVE PREVIEW -->
+    <section class="stage" aria-label="Live preview">
+      <div class="stage-bar">
+        <div class="vp-btns" role="group" aria-label="Preview viewport size">
+          <button type="button" data-vp="desktop" aria-pressed="true">💻 Desktop</button>
+          <button type="button" data-vp="tablet" aria-pressed="false"> Tablet</button>
+          <button type="button" data-vp="mobile" aria-pressed="false"> Mobile</button>
+        </div>
+        <div style="display:flex;align-items:center;gap:6px;flex-wrap:wrap">
+          <button class="b sm" id="stageDlHtml" type="button">⬇ Download .HTML</button>
+          <button class="b sm" id="stageDlPdf" type="button" style="background:linear-gradient(135deg,#e11d48,#f43f5e)"> Download .PDF</button>
+          <button class="b alt sm" id="stageCopyHtml" type="button">Copy HTML</button>
+          <button class="b alt sm" id="stagePrint" type="button">Print</button>
+        </div>
+      </div>
+      <div class="frame-wrap">
+        <div class="frame" id="previewFrame" data-vp="desktop">
+          <div id="out"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+</div>
+
+<!-- ========================================================================
+     VIEW 4: ADMIN CONSOLE (admins only)
+     ======================================================================== -->
+<div id="admin" hidden>
+  <header class="top">
+    <div class="top-left">
+      <div>
+        <h1 class="logo"><span class="logo-dot"></span>createwithaaryan</h1>
+        <p id="adHi">Admin Console</p>
+      </div>
+    </div>
+    <div class="top-right">
+      <button class="b sm" id="adToBuilder" type="button"> Open Portfolio Builder</button>
+      <button class="b sm" id="adAccount" type="button"> My Account</button>
+      <button class="b alt sm" id="adTheme" type="button" title="Toggle Dark/Light Theme">Light UI</button>
+      <button class="b alt sm" id="adLogout" type="button">Exit</button>
+    </div>
+  </header>
+
+  <div class="stats">
+    <div><small>Total Users</small><b id="ad1">0</b></div>
+    <div><small>Active</small><b id="ad2">0</b></div>
+    <div><small>Suspended</small><b id="ad3">0</b></div>
+    <div><small>Admins</small><b id="ad4">0</b></div>
+  </div>
+
+  <main class="admin-wrap">
+    <section class="admin-card" aria-label="User management">
+      <div class="sec-head">
+        <h2>User Management</h2>
+        <div class="admin-actions">
+          <button class="b sm" id="adAddToggle" type="button">+ Add User</button>
+          <button class="b alt sm" id="adExport" type="button"> Export Users</button>
+        </div>
+      </div>
+
+      <div id="adAddWrap" class="admin-add" hidden>
+        <form id="adAddForm" novalidate>
+          <div class="row2">
+            <div><label for="adName">Full name</label><input id="adName" autocomplete="off" placeholder="Student name"></div>
+            <div><label for="adEmail">Email</label><input id="adEmail" type="email" autocomplete="off" placeholder="student@gmail.com"></div>
+          </div>
+          <div class="row2">
+            <div><label for="adPass">Password <span class="hint">Min. 6 characters</span></label><input id="adPass" type="text" autocomplete="off" placeholder="Temporary password"></div>
+            <div><label for="adNewRole">Role</label>
+              <select id="adNewRole"><option value="user">User</option><option value="admin">Admin</option></select></div>
+          </div>
+          <div class="err" id="adAddErr" role="alert"></div>
+          <div class="btns"><button class="b" type="submit">Create user</button>
+          <button class="b alt" type="button" id="adAddCancel">Cancel</button></div>
+        </form>
+      </div>
+
+      <div class="admin-filters">
+        <input id="adSearch" type="search" placeholder="Search by name or email…" aria-label="Search users">
+        <select id="adRole" aria-label="Filter by role"><option value="">All roles</option><option value="admin">Admins</option><option value="user">Users</option></select>
+        <select id="adStatus" aria-label="Filter by status"><option value="">All statuses</option><option value="active">Active</option><option value="suspended">Suspended</option></select>
+        <span class="muted" id="adCount"></span>
+      </div>
+
+      <div class="status-banner" id="adMsg" role="status"></div>
+
+      <div class="table-wrap">
+        <table class="admin-table">
+          <thead><tr><th>User</th><th>Role</th><th>Status</th><th>Joined</th><th>Last login</th><th>Actions</th></tr></thead>
+          <tbody id="adRows"></tbody>
+        </table>
+      </div>
+      <p class="muted" style="margin:12px 0 0;font-size:12px">Accounts live in this browser’s local storage, so this console manages users on this device only.</p>
+    </section>
+  </main>
+</div>
+
+<div class="modal" id="adModal" hidden>
+  <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="adModalTitle">
+    <div class="modal-head"><h3 id="adModalTitle"></h3><button class="b alt sm" id="adModalClose" type="button" aria-label="Close">✕</button></div>
+    <div id="adModalBody"></div>
+  </div>
+</div>
+
+<!-- PDF Generation Overlay Modal -->
+<div class="pdf-overlay" id="pdfOverlay" hidden>
+  <div class="pdf-overlay-box">
+    <div class="pdf-spinner"></div>
+    <h3 style="margin:0 0 6px;font-size:18px">Generating High-Resolution PDF…</h3>
+    <p id="pdfOverlaySub" style="margin:0;font-size:13.5px;color:#cbd5e1">Formatting layout, fonts, and graphics for crisp export.</p>
+  </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
